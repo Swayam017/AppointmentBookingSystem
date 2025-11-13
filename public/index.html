@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Appointment Booking</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>Book an Appointment</h2>
+
+    <form id="bookingForm">
+        <input type="text" id="name" placeholder="Full Name" required>
+        <input type="email" id="email" placeholder="Email" required>
+
+        <label>Date:</label>
+        <input type="date" id="date" required>
+
+        <label>Time:</label>
+        <input type="time" id="time" required>
+
+        <select id="service">
+            <option value="Haircut">Haircut</option>
+            <option value="Spa">Spa</option>
+            <option value="Consultation">Consultation</option>
+            <option value="Cleaning">Cleaning</option>
+        </select>
+
+        <button type="submit">Book Now</button>
+    </form>
+
+    <h3>All Appointments</h3>
+
+<div class="table-wrapper">
+    <table id="appointmentTable">
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Email</th>
+                <th>Date</th>
+                <th>Time</th>
+                <th>Service</th>
+            </tr>
+        </thead>
+        <tbody></tbody>
+    </table>
+</div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
